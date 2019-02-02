@@ -32,6 +32,7 @@ Procedure assumes a git clone of the project exists in the ```~/piclinic``` fold
   * ```sudo mysql -uroot -pPASSWORD < icd10.sql```
   * ```sudo mysql -uroot -pPASSWORD < TestClinics.sql```
   * ```sudo mysql -uroot -pPASSWORD < TestUsers.sql```
+  * ```sudo mysql -uroot -pPASSWORD < 100Patients.sql```
 4. Prompt to install test data:
   * ```cd ~/CTS/tools```
   * ```python3 create-patients.py <PT ID prefix string> <number of patients to create>```
