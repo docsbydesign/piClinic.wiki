@@ -1,3 +1,8 @@
+# Purpose
+This procedure describes how to update the certificate files used by Apache to server secure content over SSL. This procedure assumes the Apache server has been installed, has already had SSL configured and has been working prior to updating the ceritificates.
+
+# Procedure
+
 After receiving the "about to expire" email from SSL for free:
 1. Open link in email to update page.
 2. Follow prompts to verify identity and ability to access the web server.
