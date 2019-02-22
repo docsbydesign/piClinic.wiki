@@ -19,6 +19,8 @@ After receiving the "about to expire" email from SSL for free:
   * private.key ==> `/etc/ssl/private/private.key`
 7. Log in to be reminded before the new ones expire in 3 months.
 
+# Verification
+
 Log into the site:
 * https://test.piclinic.org/clinicLogin.php
 * https://dev.piclinic.org/clinicLogin.php
