@@ -16,6 +16,6 @@ After receiving the "about to expire" email from SSL for free:
 
 Log into the site:
 * https://test.piclinic.org/ClinicLogin.php
-* https://dev.piclinic.org/ClinicLogin.php
+* https://dev.piclinic.org/clinicLogin.php
 
 If the page opens, you've successfully updated the certificates. You can also wait until after the old certs expire and try again to be 100% sure.
