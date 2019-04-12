@@ -18,22 +18,31 @@ Procedure assumes a git clone of the project exists in the ```~/piclinic``` fold
   * ```sudo rm -R *```
   * ```sudo mkdir images```
   * ```sudo mkdir deleted```
+  * ```sudo mkdir downloads```
   * ```sudo chown -R www-data:www-data *```
   * ```sudo chmod -R 750 *```
 3. Empty and reload the ```/var/www/html``` folder:
+  * assumes the ```/var/www/pass``` folder is current
   * ```sudo cd /var/www/html```
   * ```sudo rm -R *```
   * ```sudo cp -R ~/piclinic/www/html/* .```
+  * ```sudo chown -R www-data:www-data *```
+  * ```sudo chmod -R 750 *```
+  * to update the download scripts:
+  * ```sudo cd /var/www/scripts```
+  * ```sudo rm -R *```
+  * ```sudo cp -R ~/piclinic/www/scripts/* .```
   * ```sudo chown -R www-data:www-data *```
   * ```sudo chmod -R 750 *```
 4. Create/reset the database
   * ```cd ~/piclinic/sql```
   * ```sudo mysql -uroot -pPASSWORD < piclinic.sql```
   * ```sudo mysql -uroot -pPASSWORD < icd10.sql```
+  * The following steps are used only on development systems
   * ```sudo mysql -uroot -pPASSWORD < TestClinics.sql```
   * ```sudo mysql -uroot -pPASSWORD < TestUsers.sql```
   * ```sudo mysql -uroot -pPASSWORD < 100Patients.sql```
-4. Prompt to install test data:
+4. Prompt to install test data **NOTE: This is not supported in the piClinic Console, yet**
   * ```cd ~/CTS/tools```
   * ```python3 create-patients.py <PT ID prefix string> <number of patients to create>```
   * ```python3 create-visits.py <number of history days> <number of visits per day>```
