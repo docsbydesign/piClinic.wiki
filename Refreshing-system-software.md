@@ -12,8 +12,8 @@ Procedure assumes a git clone of the project exists in the ```~/piclinic``` fold
 1. ```cd ~/piclinic/web``` 
 1. Do a ```git pull origin master``` to get the current app files.<br>You can also do a  ```git pull origin <release>``` where <release> is the tag of the specific release build.
     * Note that if this displays an error message like ```Please commit your changes or stash them before you merge.```, try this command, ```git reset --hard HEAD``` and then try the git pull command again.
-1. Archive and clear any log files in the  ```/var/log/cts``` folder
-2. Empty and, if necessary, recreate the image folder ```/var/local/piclinic/images``` and ```var/local/piclinic/deleted```
+1. Archive and clear any log files in the  ```/var/log/piclinic``` folder
+2. Empty and, if necessary, recreate the image folder ```/var/local/piclinic/images``` and ```var/local/piclinic/deleted``` **(NOTE: ```images``` and ```deleted``` are not currently used in the piClinic Console)**
   * ```sudo cd /var/local/piclinic/```
   * ```sudo rm -R *```
   * ```sudo mkdir images```
