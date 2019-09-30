@@ -17,7 +17,9 @@ After receiving the "about to expire" email from SSL for free:
   * ca_bundle.crt ==> `/etc/ssl/certs/ca_bundle.crt`
   * certificate.crt ==> `/etc/ssl/certs/certificate.crt`
   * private.key ==> `/etc/ssl/private/private.key`
-7. Log in to be reminded before the new ones expire in 3 months.
+7. Restart the apache service on the server
+  * `systemctl restart apache2`
+8. Log in to the *SSL for free* site to be reminded before the new ones expire in 3 months.
 
 # Verification
 
