@@ -10,6 +10,21 @@ After receiving the "about to expire" email:
     ```
     openssl req -new -newkey rsa:2048 -nodes -keyout private.key -out dev_piclinic_org_csr.txt
     ```
+    Respond to the prompts as:
+    ```
+    Country Name (2 letter code) [AU]:US
+    State or Province Name (full name) [Some-State]:WA
+    Locality Name (eg, city) []:Seattle
+    Organization Name (eg, company) [Internet Widgits Pty Ltd]:piclinic.org
+    Organizational Unit Name (eg, section) []:
+    Common Name (e.g. server FQDN or YOUR name) []:dev.piclinic.org
+    Email Address []:
+
+    Please enter the following 'extra' attributes
+    to be sent with your certificate request
+    A challenge password []:
+    An optional company name []:
+    ```
 1.  Upload the CSR.
 1.  Select the email verification process and send email to `admin@piclinic.org`.
 1.  Click the verification link and submit the code.
